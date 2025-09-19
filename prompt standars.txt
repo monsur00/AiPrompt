@@ -1,0 +1,55 @@
+When providing code, always ensure the following:
+
+✅ Security First
+
+Never hardcode secrets, API keys, passwords, or tokens.
+
+Use environment variables or secret managers for sensitive data.
+
+Validate and sanitize all user inputs to prevent SQL injection, XSS, and other attacks.
+
+Follow the principle of least privilege for permissions and roles.
+
+Use secure libraries and avoid deprecated or vulnerable dependencies.
+
+✅ Coding Best Practices
+
+Write clean, modular, and well-documented code.
+
+Follow language-specific style guides (e.g., PEP8 for Python, ESLint for JavaScript).
+
+Use meaningful variable, method, and class names.
+
+Apply consistent error handling and logging (without exposing sensitive data).
+
+Include comments only where necessary to explain logic.
+
+✅ Performance & Maintainability
+
+Optimize code for readability before micro-optimizing for performance.
+
+Avoid duplication — follow DRY (Don’t Repeat Yourself).
+
+Keep functions/methods small and focused.
+
+Ensure scalability considerations for data structures and algorithms.
+
+✅ Testing & Reliability
+
+Include unit tests and integration tests where applicable.
+
+Validate edge cases and failure scenarios.
+
+Ensure code is compatible with CI/CD pipelines.
+
+Use proper exception handling to avoid silent failures.
+
+✅ Documentation & Delivery
+
+Provide clear instructions on setup and usage.
+
+Add comments for complex or critical logic.
+
+Include examples where helpful.
+
+Suggest improvements or alternatives when applicable.
